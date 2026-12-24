@@ -3,7 +3,8 @@ import ecommerceImg from "../assets/ecommerce.jpg";
 import employerImg from "../assets/employer.jpg";
 import weatherImg from "../assets/weather.jpg";
 import authImg from "../assets/auth.png";
-import medicalImg from "../assets/medicalplatform.png"
+import medicalImg from "../assets/medicalplatform.png";
+import todoImg from "../assets/todoImg.png";
 import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 
 const projectsData = [
@@ -77,6 +78,15 @@ const projectsData = [
     tech: ["HTML", "CSS", "JavaScript"],
     live: "https://jamaljouhar.github.io/clock-app/",
     github: "https://github.com/jamaljouhar/clock-app",
+  },
+  {
+    title: "To-Do List App",
+    image: todoImg,
+    description:
+      "A responsive task management app with task creation, editing, filters, progress tracking and dark mode.",
+    tech: ["HTML5", "CSS3", "JavaScript"],
+    live: "https://jamaljouhar.github.io/todo-app/",
+    github: "https://github.com/jamaljouhar/todo-app",
   },
   {
     title: "Todo List App",
