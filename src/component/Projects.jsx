@@ -24,12 +24,13 @@ const projectsData = [
     github: "https://github.com/jamaljouhar/employees-management-system",
   },
   {
-    title: "E-commerce Website",
+    title: "E-commerce Platform",
     image: ecommerceImg,
     description:
-      "A full-stack e-commerce platform with product management, authentication, orders, customers and an admin dashboard.",
+      "A full-stack e-commerce ecosystem featuring a responsive web application and a cross-platform mobile app. Includes secure authentication, product and category management, shopping cart, order processing, customer management, and an admin dashboard.",
     tech: [
       "React.js",
+      "React Native",
       "TypeScript",
       "Tailwind CSS",
       "Java",

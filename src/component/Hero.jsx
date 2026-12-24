@@ -80,9 +80,11 @@ function Hero() {
              </div>
 
              <div className="hero-tech">
-               <span>React</span>
+               <span>React.js</span>
+               <span>React Native</span>
                <span>Spring Boot</span>
-               <span>TypeScript</span>
+               <span>Symfony</span>
+               <span>SQL</span>
                <span>PostgreSQL</span>
              </div>
            </div>

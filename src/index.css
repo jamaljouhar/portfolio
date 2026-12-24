@@ -692,7 +692,7 @@ section { scroll-margin-top: calc(var(--header-h) + 14px); }
   font-size: 12px;
   font-weight: 600;
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1001,7 +1001,6 @@ textarea:focus-visible {
 
 @media (max-width: 576px) {
   :root { --header-h: 68px; }
-
   .logo span { width: 32px; height: 32px; }
   .hero-title { font-size: 2.4rem; }
   .hero-desc { font-size: 0.95rem; line-height: 1.7; }
